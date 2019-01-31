@@ -20,6 +20,9 @@ Why xyz command not works without the plugin that contains it?
 I have enabled a Switch plugin, and installed the RPi.GPIO dependency. GPIO still not works, why?
 - You must be an advanced ESPEasy user, and skipped the [Raspberry PI class](https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins). :) RPIEasy goal was to made it easy to use functions, but it does not replace knowledge. You have to setup the pin usage mode, INPUT (including PullDown or Pullup) or OUTPUT before use. This is why i've created Hardware/Pinouts&Ports settings page, not just for decoration. After you choose proper modes, a reboot may or may not needed.
 
+I can not setup pin states at the Pinout&Ports page!
+- Sorry, there are some Linux distributions that mounts / directory in readonly mode to prevent data corruption or /boot partition is mounted in RO mode after a non-clean shutdown. You have to run e2fsck or similar to fix filesystem error or made any necessary actions to make /boot/config.txt file writable, or modify it manually.
+
 Why do not you create SD card image for RPI A/B/Zero?
 - I repeat: modularity is a primary goal. And making a 2GB image for a 100kb script?
 
@@ -33,3 +36,5 @@ Why xyz device is not supported?
 I've found a bug, what should i do?
 - Drop some line to the [LetsControlit forum](https://www.letscontrolit.com/forum/viewtopic.php?f=4&t=6237) OR [open a new issue](https://github.com/enesbcs/rpieasy/issues), with the proper Logs and details please. I am not a mind reader psychic.
 
+Why not merging efforts with uPyEasy?
+- MicroPython and Python3 are similar, but not the same. Read on if you do not believe me.
