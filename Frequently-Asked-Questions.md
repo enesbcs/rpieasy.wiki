@@ -2,7 +2,7 @@ Why Raspberry Pi?
 - My first SBC was a Raspberry PI Zero W, my second was an Orange Pi Zero W. Stability and usability is much more better on the Raspberry side, so since then, i'm only using Raspberry's.
 
 Can other SBC's used with RPIEasy?
-- In theory any Debian/Ubuntu Linux based PC can be used to run RPIEasy, but only with a subset of plugins. If someone really wants for a specific SBC support, than send it to me, and i will see. (it's unlikely that i will shop something that i would never use) The complete GPIO layer has to be redo for this task...
+- In theory any Debian/Ubuntu Linux based PC can be used to run RPIEasy, but only with a subset of plugins. If someone really wants for a specific SBC support, than send it to me, and i will see. (it's unlikely that i will shop something that i would never use) The complete GPIO layer has to be redone to complete this task...
 
 Why Python? It is so ...
 - I know that for some time-sensitive operations Python is not the best. But it is easy (to me at least) to code and can be fixed quickly if made some mistakes, without compilation. :) And last but not least: there are a ton of different sample codes for python and raspberry.
@@ -24,7 +24,7 @@ I can not setup pin states at the Pinout&Ports page!
 - Sorry, there are some Linux distributions that mounts / directory in readonly mode to prevent data corruption or /boot partition is mounted in RO mode after a non-clean shutdown. You have to run e2fsck or similar to fix filesystem error or made any necessary actions to make /boot/config.txt file writable, or modify it manually.
 
 Why do not you create SD card image for RPI A/B/Zero?
-- I repeat: modularity is a primary goal. And making a 2GB image for a 100kb script?
+- I repeat: modularity is a primary goal. And always making a 2GB image for a 100kb script that changes 5 times in a week?
 
 Why there are a lot of bugs and issues in RPIEasy?
 - I am not a real programmer, just a hobby programmer. I have a day job in property protection business, with a lots of work to do. Still try to fix errors in my spare time if i can, and upgrade my home system. (involving several Raspberry's and ESP8266's)
