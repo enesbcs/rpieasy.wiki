@@ -1,1 +1,1 @@
-[https://github.com/haraldtux/rpieasy-update](https://github.com/haraldtux/rpieasy-update)
+[https://github.com/haraldtux/rpieasy-cli-tools](https://github.com/haraldtux/rpieasy-cli-tools)
