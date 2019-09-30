@@ -6,7 +6,7 @@ blecommand,loracommand,espnowcommand,serialcommand
 And there are some external commands, which are implemented by plugins:
 
 P001&P029:
-gpio,pwm,pulse,longpulse,
+gpio,pwm,pulse,longpulse,tone,rtttl
 
 P007:
 pfcdac
